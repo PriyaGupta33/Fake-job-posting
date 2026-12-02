@@ -1,0 +1,2 @@
+analysed_at,job_title,company,location,salary,classification,model_name,probability,decision_score,detected_indicators
+2026-12-03 00:14:31,Data Entry Executive - Work From Home,Global Career Solutions,	Mumbai / Remote,"	Rs. 45,000 per month",Potentially Fraudulent,LogisticRegression,0.9999999296891852,,6
