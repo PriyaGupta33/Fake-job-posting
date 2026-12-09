@@ -2,7 +2,7 @@
 
 An academic machine-learning project that analyzes job postings and predicts whether a listing is Genuine or Potentially Fraudulent using Natural Language Processing (NLP) and machine-learning techniques.
 
-> **Disclaimer:** This project uses a synthetic dataset for academic demonstration. Predictions are not proof that a real job or employer is fraudulent or genuine.
+
 
 ## Project Overview
 
